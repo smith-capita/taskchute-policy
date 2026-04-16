@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskChute - プライバシーポリシー / Privacy Policy</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1f26; background: #fafbfc; }
+  .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+  h1 { font-size: 28px; margin-bottom: 8px; }
+  h2 { font-size: 20px; margin-top: 32px; margin-bottom: 12px; color: #4a7fb5; }
+  h3 { font-size: 16px; margin-top: 20px; margin-bottom: 8px; }
+  p, li { font-size: 15px; margin-bottom: 8px; }
+  ul { padding-left: 24px; }
+  .date { color: #6b7280; font-size: 14px; margin-bottom: 24px; }
+  .lang-switch { text-align: right; margin-bottom: 20px; }
+  .lang-switch a { color: #4a7fb5; text-decoration: none; font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+  th, td { border: 1px solid #d1d5db; padding: 8px 12px; text-align: left; font-size: 14px; }
+  th { background: #f0f2f5; }
+  .section-en { display: none; }
+  hr { border: none; border-top: 1px solid #e5e7eb; margin: 32px 0; }
+  footer { text-align: center; color: #6b7280; font-size: 13px; margin-top: 40px; }
+</style>
+<script>
+function toggleLang() {
+  document.querySelectorAll('.section-ja').forEach(el => el.style.display = el.style.display === 'none' ? '' : 'none');
+  document.querySelectorAll('.section-en').forEach(el => el.style.display = el.style.display === 'none' ? '' : 'none');
+}
+</script>
+</head>
+<body>
+<div class="container">
+
+<div class="lang-switch"><a href="javascript:toggleLang()">English / 日本語</a></div>
+
+<!-- ===== 日本語 ===== -->
+<div class="section-ja">
+
+<h1>プライバシーポリシー</h1>
+<p class="date">最終更新日: 2026年4月15日</p>
+
+<p>TaskChute（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。本プライバシーポリシーは、本アプリが収集する情報、その利用方法、およびユーザーの権利について説明します。</p>
+
+<h2>1. 収集する情報</h2>
+
+<h3>1.1 ユーザーが提供する情報</h3>
+<table>
+<tr><th>情報</th><th>目的</th><th>保存場所</th></tr>
+<tr><td>タスクデータ（タイトル、日時、優先度等）</td><td>タスク管理機能</td><td>端末内ローカルDB</td></tr>
+<tr><td>日記データ</td><td>日記機能</td><td>端末内ローカルDB</td></tr>
+<tr><td>Google アカウント情報（メールアドレス）</td><td>マルチデバイス同期</td><td>Google Drive（ユーザーのアカウント内）</td></tr>
+</table>
+
+<h3>1.2 自動的に収集する情報</h3>
+<table>
+<tr><th>情報</th><th>目的</th><th>収集元</th></tr>
+<tr><td>位置情報</td><td>ジオフェンシング通知</td><td>端末GPS（ユーザー許可時のみ）</td></tr>
+<tr><td>音声データ</td><td>日記の音声入力</td><td>端末マイク（ユーザー操作時のみ、録音は保存されません）</td></tr>
+<tr><td>広告識別子</td><td>パーソナライズ広告</td><td>Google AdMob（ATT許可時のみ）</td></tr>
+</table>
+
+<h2>2. 情報の利用目的</h2>
+<ul>
+<li>タスク管理・日記・カレンダー機能の提供</li>
+<li>指定場所への到着通知（位置情報通知）</li>
+<li>音声認識による日記のテキスト変換</li>
+<li>Google Drive を介したマルチデバイス同期</li>
+<li>広告の表示（無料版のみ）</li>
+<li>アプリの改善・不具合の修正</li>
+</ul>
+
+<h2>3. データの保存と管理</h2>
+<p>本アプリは<strong>オフラインファースト設計</strong>です。</p>
+<ul>
+<li><strong>タスク・日記データ</strong>: 端末内のローカルデータベース（SQLite）に保存されます。外部サーバーへの送信は行いません。</li>
+<li><strong>同期データ</strong>: ユーザーが同期機能を有効にした場合のみ、ユーザー自身の Google Drive（appDataFolder）にデータが保存されます。開発者はこのデータにアクセスできません。</li>
+<li><strong>音声データ</strong>: 端末上でリアルタイムにテキスト変換され、音声データ自体は保存・送信されません。</li>
+</ul>
+
+<h2>4. 第三者への提供</h2>
+<p>本アプリは、以下のサードパーティサービスを利用します。</p>
+<table>
+<tr><th>サービス</th><th>目的</th><th>プライバシーポリシー</th></tr>
+<tr><td>Google AdMob</td><td>広告配信</td><td><a href="https://policies.google.com/privacy">Google プライバシーポリシー</a></td></tr>
+<tr><td>Google Sign-In / Drive API</td><td>認証・同期</td><td><a href="https://policies.google.com/privacy">Google プライバシーポリシー</a></td></tr>
+<tr><td>RevenueCat</td><td>アプリ内課金管理</td><td><a href="https://www.revenuecat.com/privacy">RevenueCat プライバシーポリシー</a></td></tr>
+<tr><td>Apple Speech Recognition</td><td>音声認識</td><td><a href="https://www.apple.com/legal/privacy/">Apple プライバシーポリシー</a></td></tr>
+</table>
+<p>上記以外の第三者に個人情報を販売・提供することはありません。</p>
+
+<h2>5. ユーザーの権利</h2>
+<ul>
+<li><strong>データの削除</strong>: アプリをアンインストールすることで、端末内の全データが削除されます。Google Drive 上の同期データは、Google Drive の設定から削除できます。</li>
+<li><strong>位置情報の制御</strong>: 端末の設定から位置情報の許可をいつでも変更できます。</li>
+<li><strong>広告トラッキングの制御</strong>: iOS の ATT ダイアログ、または端末の設定から広告トラッキングを無効にできます。</li>
+<li><strong>アカウント削除</strong>: Google Drive 同期を使用している場合、アプリ内の「ログアウト」でアカウント連携を解除できます。</li>
+</ul>
+
+<h2>6. 子どものプライバシー</h2>
+<p>本アプリは13歳未満の子どもを対象としていません。13歳未満の子どもから意図的に個人情報を収集することはありません。</p>
+
+<h2>7. セキュリティ</h2>
+<p>データは端末内のローカルデータベースに暗号化されずに保存されます。端末のパスコード・生体認証によってデータが保護されます。Google Drive との通信は HTTPS で暗号化されます。</p>
+
+<h2>8. ポリシーの変更</h2>
+<p>本ポリシーは予告なく変更される場合があります。重要な変更がある場合は、アプリ内で通知します。</p>
+
+<h2>9. お問い合わせ</h2>
+<p>プライバシーに関するご質問がある場合は、以下までご連絡ください。</p>
+<p>メール: <a href="mailto:support@taskchute-app.com">support@taskchute-app.com</a></p>
+
+</div>
+
+<!-- ===== English ===== -->
+<div class="section-en">
+
+<h1>Privacy Policy</h1>
+<p class="date">Last updated: April 15, 2026</p>
+
+<p>TaskChute ("the App") respects your privacy and is committed to protecting your personal information. This Privacy Policy explains what information we collect, how we use it, and your rights.</p>
+
+<h2>1. Information We Collect</h2>
+
+<h3>1.1 Information You Provide</h3>
+<table>
+<tr><th>Information</th><th>Purpose</th><th>Storage</th></tr>
+<tr><td>Task data (title, date, priority, etc.)</td><td>Task management</td><td>Local device database</td></tr>
+<tr><td>Diary entries</td><td>Diary feature</td><td>Local device database</td></tr>
+<tr><td>Google account info (email)</td><td>Multi-device sync</td><td>Google Drive (user's own account)</td></tr>
+</table>
+
+<h3>1.2 Automatically Collected Information</h3>
+<table>
+<tr><th>Information</th><th>Purpose</th><th>Source</th></tr>
+<tr><td>Location data</td><td>Geofencing notifications</td><td>Device GPS (with permission only)</td></tr>
+<tr><td>Audio data</td><td>Voice input for diary</td><td>Device microphone (during active use only, not stored)</td></tr>
+<tr><td>Advertising identifier</td><td>Personalized ads</td><td>Google AdMob (with ATT consent only)</td></tr>
+</table>
+
+<h2>2. How We Use Information</h2>
+<ul>
+<li>Providing task management, diary, and calendar features</li>
+<li>Location-based arrival notifications</li>
+<li>Speech-to-text conversion for diary entries</li>
+<li>Multi-device sync via Google Drive</li>
+<li>Displaying ads (free version only)</li>
+<li>App improvement and bug fixes</li>
+</ul>
+
+<h2>3. Data Storage</h2>
+<p>This app is designed <strong>offline-first</strong>.</p>
+<ul>
+<li><strong>Task & diary data</strong>: Stored in a local SQLite database on your device. No data is sent to external servers.</li>
+<li><strong>Sync data</strong>: Only when sync is enabled, data is stored in your own Google Drive (appDataFolder). The developer cannot access this data.</li>
+<li><strong>Audio data</strong>: Converted to text in real-time on your device. Audio is never stored or transmitted.</li>
+</ul>
+
+<h2>4. Third-Party Services</h2>
+<table>
+<tr><th>Service</th><th>Purpose</th><th>Privacy Policy</th></tr>
+<tr><td>Google AdMob</td><td>Ad delivery</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+<tr><td>Google Sign-In / Drive API</td><td>Authentication & sync</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+<tr><td>RevenueCat</td><td>In-app purchase management</td><td><a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></td></tr>
+<tr><td>Apple Speech Recognition</td><td>Voice recognition</td><td><a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></td></tr>
+</table>
+<p>We do not sell or share your personal information with any other third parties.</p>
+
+<h2>5. Your Rights</h2>
+<ul>
+<li><strong>Data deletion</strong>: Uninstalling the app deletes all local data. Google Drive sync data can be deleted from Google Drive settings.</li>
+<li><strong>Location control</strong>: You can change location permissions at any time in device settings.</li>
+<li><strong>Ad tracking control</strong>: You can disable ad tracking via the iOS ATT dialog or device settings.</li>
+<li><strong>Account deletion</strong>: Use the "Sign out" option in the app to disconnect your Google account.</li>
+</ul>
+
+<h2>6. Children's Privacy</h2>
+<p>This app is not intended for children under 13. We do not knowingly collect personal information from children under 13.</p>
+
+<h2>7. Security</h2>
+<p>Data is stored in a local database on your device, protected by your device's passcode and biometric authentication. Communication with Google Drive is encrypted via HTTPS.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>This policy may be updated without prior notice. Significant changes will be notified within the app.</p>
+
+<h2>9. Contact</h2>
+<p>For privacy-related questions, contact us at: <a href="mailto:support@taskchute-app.com">support@taskchute-app.com</a></p>
+
+</div>
+
+<hr>
+<footer>
+  &copy; 2026 TaskChute App. All rights reserved.
+</footer>
+
+</div>
+</body>
+</html>
